@@ -33,7 +33,7 @@ dependencies:
     sdk: flutter
 
   material_ui: ^1.0.0
-  cupertino_ui: ^1.0.0
+  cupertino_ui: ^1.1.7
 
   google_fonts: ^9.0.0
 
@@ -41,7 +41,7 @@ dependencies:
 
   http: ^1.0.0
 
-  image: ^4.0.17
+  image: ^4.13.1
 
   path_provider: ^2.0.15
   shared_preferences: ^2.1.2
@@ -71,7 +71,7 @@ dev_dependencies:
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
 
-  golden_screenshot: ^12.1.1
+  golden_screenshot: ^12.2.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
